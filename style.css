@@ -1,0 +1,21 @@
+body {
+  /* Font for non-heading text */
+  font-family: 'Open Sans', sans-serif;
+  /* Dark Blue text color */
+  color: darkblue;
+  /* Creamy background color */
+  background-color: ivory;
+  /* Margins: Top 10px, Right 50px, Bottom 10px, Left 50px */
+  margin: 10px 50px 10px 50px;
+}
+
+/* Font for all headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Oswald', sans-serif;
+}
+
+/* Image alignment and spacing */
+img {
+  float: left;    /* This makes the text wrap around the logo */
+  margin: 10px;   /* This adds space so text doesn't touch the logo */
+}
