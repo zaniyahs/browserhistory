@@ -16,6 +16,36 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Image alignment and spacing */
 img {
-  float: left;    /* This makes the text wrap around the logo */
-  margin: 10px;   /* This adds space so text doesn't touch the logo */
+  display: block; /* Changed from float to display block for better column fit */
+  margin: 10px auto; /* Centers the logo in the 300px column */
+}
+
+/* --- NEW ASSIGNMENT STYLES START HERE --- */
+
+/* Layout for the three columns */
+.browser-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.browser-container section {
+    width: 300px;
+    margin: 10px;
+}
+
+/* Navigation Bar Styling */
+#table-of-contents h2 {
+    display: none; /* Removes the "Table of Contents" header */
+}
+
+#table-of-contents ul {
+    display: flex; /* Makes the list horizontal */
+    list-style-type: none; /* Removes bullets */
+    padding: 0;
+    justify-content: center;
+}
+
+#table-of-contents li {
+    margin: 0 15px; /* Spaces out the links */
 }
